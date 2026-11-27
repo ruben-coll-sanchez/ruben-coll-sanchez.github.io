@@ -100,7 +100,7 @@ function HeroSection() {
         <h1 id="hero-title">Rubén Coll Sánchez<span className="hero-period">.</span></h1>
         <p className="hero-role">Junior R&amp;D Engineer at Huawei Paris</p>
         <p className="hero-description">
-          Distributed ML/HPC Systems. Heterogeneous computing. 
+          Distributed HPC/AI Systems. Heterogeneous computing. 
 	  Analytical models of performance.
         </p>
         <a className="text-link" href="#publications">
@@ -123,12 +123,11 @@ function HeroSection() {
 }
 
 const skills = [
-  "Parallel & Distributed Computing",
-  "HPC Systems",
-  "Hardware Architecture",
+  "Parallel Computing",
+  "HPC Systems & Networks",
   "Compilers",
   "AI/ML Training & Inference",
-  "Programming models",
+  "Programming Languages",
   "HW/SW Codesign",
 ]
 
@@ -150,13 +149,12 @@ function AboutSection() {
 	    I make systems easier to understand.
 	  </p>
 	  <p>
-	    My work is directed towards formal methods that characterize heterogeneous computer architectures, and explain the behaviour of the processes that run on them. My targets are properties that matter in practice, yet remain difficult to approach: end-to-end performance, resource consumption, efficiency...
+	    My work is directed towards characterizing heterogeneous computer networks using formal methodologies. My targets are properties that matter in practice, yet remain difficult to approach: end-to-end performance, resource consumption, energy efficiency...
 	  </p>
 	  <p>
-	    I aim to offer unified, simplified views of complex computer systems, that can be reliably used to make strategic decisions. My approach has been applied effectively on distributed ML training workloads.
+	    I aim to offer unified views of complex computer systems, that can be reliably used to make strategic decisions. My approach has been applied effectively on distributed ML training workloads.
 	  </p>
         </div>
-	<span>  </span>
         <a className="cv-link" href="/docs/CV_RCS.pdf" target="_blank" rel="noreferrer">
           View CV <span>(PDF)</span><span aria-hidden="true">↗</span>
         </a>
